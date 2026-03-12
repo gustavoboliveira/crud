@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: crud
+
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      url: /h2-console
+
+  jpa:
+    hibernate:
+      format_sql: true
+    show-sql: true
